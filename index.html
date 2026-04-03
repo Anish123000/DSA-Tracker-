@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Smart DSA Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🚀 Smart DSA Tracker</h1>
+
+    <!-- Dashboard -->
+    <div class="dashboard">
+        <div class="card" id="totalCard">Total: 0</div>
+        <div class="card" id="solvedCard">Solved: 0</div>
+        <div class="card" id="progressCard">Progress: 0%</div>
+    </div>
+
+    <!-- Input -->
+    <div class="input-box">
+
+        <input type="text" id="problemName" placeholder="Problem name">
+
+        <select id="difficulty">
+            <option>Easy</option>
+            <option>Medium</option>
+            <option>Hard</option>
+        </select>
+
+        <input type="text" id="tag" placeholder="Tag">
+        <input type="text" id="note" placeholder="Note">
+
+        <button onclick="addProblem()">➕ Add</button>
+
+        <br><br>
+
+        <input type="text" id="search" placeholder="Search">
+        
+        <select id="filter">
+            <option>All</option>
+            <option>Solved</option>
+            <option>Unsolved</option>
+        </select>
+
+    </div>
+
+    <!-- Recommendation -->
+    <div id="recommendationBox">
+        🎯 Smart Recommendation
+    </div>
+
+    <!-- List -->
+    <ul id="problemList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
